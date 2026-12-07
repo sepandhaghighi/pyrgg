@@ -1,2 +1,2 @@
-pyyaml>=3.12
+pyyaml>=6.0.4
 art>=0.7
